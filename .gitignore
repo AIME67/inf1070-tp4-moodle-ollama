@@ -1,0 +1,10 @@
+# Données d'exécution produites par les conteneurs (jamais versionnées)
+remise/mysql/
+remise/html/moodle/
+remise/html/moodledata/
+remise/html/cli_php.ini
+remise/html/apache_php.ini
+remise/scripts/moodle/apache2/
+remise/scripts/moodle/php/
+*.deb
+.cache
